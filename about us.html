@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- SEO -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | AR LIFE Photography – Our Journey & Experience</title>
+
+<meta name="description" content="Learn about AR LIFE Photography, our 5+ years journey, professional photography experience, and commitment to delivering premium results for multiple clients.">
+<meta name="keywords" content="about photography studio, professional photographers, photography experience, wedding photography experts">
+<meta name="author" content="AR LIFE Photography">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    padding-bottom: 10px;
+}
+
+/* HEADER */
+header {
+    padding: 22px;
+    border-bottom: 1px solid #333;
+    text-align: center;
+    position: relative;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(120deg,#fff,#f5e7b2,#d4af37,#fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+    font-size: 14px;
+    opacity: .85;
+    margin-top: 6px;
+}
+
+/* NAV */
+.menu-btn {
+    position: absolute;
+    right: 20px;
+    top: 22px;
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 18px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover { text-decoration: underline; }
+
+/* HERO */
+.hero {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: 14px auto 0;
+    opacity: .85;
+    line-height: 1.7;
+}
+
+/* JOURNEY SECTIONS */
+.journey {
+    padding: 60px 20px;
+}
+
+.journey-block {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto 70px;
+}
+
+.journey-block:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.journey-text {
+    flex: 1;
+}
+
+.journey-text h2 {
+    font-size: 26px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.journey-text p {
+    font-size: 15px;
+    line-height: 1.8;
+    opacity: .85;
+}
+
+.journey-media {
+    flex: 1;
+}
+
+.journey-media img,
+.journey-media video {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+footer {
+    background: linear-gradient(180deg, #000, #120c02);
+    border-top: 1px solid #333;
+    padding: 50px 20px 25px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-column h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.footer-column p,
+.footer-column a {
+    opacity: 0.85;
+    line-height: 1.7;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #d4af37;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+    .journey-block {
+        flex-direction: column !important;
+    }
+    .journey-media img,
+    .journey-media video {
+        height: 260px;
+    }
+}
+
+@media (max-width:768px){
+    nav{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        right:20px;
+        top:75px;
+        background:#000;
+        border:1px solid #333;
+        padding:12px;
+        width:200px;
+    }
+    nav.show{display:flex;}
+    .menu-btn{display:block;}
+    .hero h1{font-size:30px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">AR LIFE Photography</div>
+    <div class="tagline">Luxury • Emotion • Timeless Frames</div>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="menu">
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\home.html">Home</a>
+        <a href="about us.html">About</a>
+        <a href="#">Services</a>
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\gallery.html">Gallery</a>
+        <a href="#">Pricing</a>
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Our Journey in Photography</h1>
+    <p>
+        With over <strong>5+ years of professional photography experience</strong>,
+        AR LIFE Photography has been dedicated to capturing real emotions,
+        delivering premium-quality visuals, and building long-term trust with clients.
+    </p>
+</section>
+
+<section class="journey">
+
+    <div class="journey-block">
+        <div class="journey-text">
+            <h2>The Beginning</h2>
+            <p>
+                Our journey began with a passion for storytelling through the lens.
+                What started as a creative interest evolved into a professional photography
+                studio focused on quality, consistency, and emotional depth.
+            </p>
+        </div>
+        <div class="journey-media">
+            <img src="https://source.unsplash.com/800x600/?camera,photographer" alt="Photography journey beginning">
+        </div>
+    </div>
+
+    <div class="journey-block">
+        <div class="journey-text">
+            <h2>Professional Growth & Experience</h2>
+            <p>
+                Over the years, we have worked with multiple clients across weddings,
+                maternity, newborn, couple shoots, and family portraits.
+                Each project strengthened our expertise in lighting, composition,
+                client coordination, and on-time delivery.
+            </p>
+        </div>
+        <div class="journey-media">
+            <img src="https://source.unsplash.com/800x600/?photoshoot,studio" alt="Professional photography experience">
+        </div>
+    </div>
+
+    <div class="journey-block">
+        <div class="journey-text">
+            <h2>Quality Delivery & Client Satisfaction</h2>
+            <p>
+                We believe photography is not just about capturing images,
+                but delivering perfectly curated outputs. From editing to final delivery,
+                every photograph goes through a detailed quality process to ensure
+                premium results that exceed client expectations.
+            </p>
+        </div>
+        <div class="journey-media">
+            <video autoplay muted loop>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <div class="journey-block">
+        <div class="journey-text">
+            <h2>Trusted by Multiple Clients</h2>
+            <p>
+                With a strong reputation built on trust and consistency,
+                AR LIFE Photography has successfully delivered projects
+                for numerous clients. Our focus remains on long-term relationships,
+                professionalism, and delivering memorable visual stories.
+            </p>
+        </div>
+        <div class="journey-media">
+            <img src="https://source.unsplash.com/800x600/?wedding,photography" alt="Multiple client photography projects">
+        </div>
+    </div>
+
+</section>
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>AR LIFE Photography</h3>
+            <p>
+                Premium photography studio specializing in wedding,
+                maternity, newborn, couple, and portrait photography.
+                Capturing emotions with luxury and timeless elegance.
+            </p>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\home.html">Home</a><br>
+            <a href="about us.html">About Us</a><br>
+            <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\gallery.html">Gallery</a><br>
+            <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\contact.html">Contact Us</a><br>
+            <a href="#">Pricing</a>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📞 Phone: <a href="tel:+919999999999">+91 99999 99999</a></p>
+            <p>💬 WhatsApp: <a href="https://wa.me/919999999999">Chat on WhatsApp</a></p>
+            <p>📧 Email: <a href="mailto:arlifephotography@gmail.com">
+                arlifephotography@gmail.com</a></p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <p>
+                📸 Instagram:<br>
+                <a href="https://instagram.com/arlifephotography" target="_blank">
+                    @arlifephotography
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 AR LIFE Photography — Luxury Visual Storytelling<br>
+    </div>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>

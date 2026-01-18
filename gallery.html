@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | AR LIFE Photography</title>
+
+<meta name="description" content="Explore the complete photography gallery of AR LIFE Photography including wedding, maternity, newborn, child and couple shoots.">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(180deg,#000,#0b0b0b,#1a1205);
+    color: #fff;
+    padding-bottom: 10px;
+}
+
+/* HEADER */
+header {
+    padding: 22px;
+    border-bottom: 1px solid #333;
+    text-align: center;
+    position: relative;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background: linear-gradient(120deg,#fff,#f5e7b2,#d4af37,#fff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+    font-size: 14px;
+    opacity: .85;
+    margin-top: 6px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 18px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover { text-decoration: underline; }
+
+/* HERO */
+.hero {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: 12px auto 0;
+    opacity: .85;
+}
+
+/* GALLERY SECTION */
+.section {
+    padding: 50px 20px;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.section p {
+    text-align: center;
+    opacity: .8;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 16px;
+}
+
+.grid img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: transform .35s, box-shadow .35s;
+    border: 1px solid #333;
+}
+
+.grid img:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 20px rgba(212,175,55,0.4);
+}
+
+
+footer {
+    background: linear-gradient(180deg, #000, #120c02);
+    border-top: 1px solid #333;
+    padding: 50px 20px 25px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.footer-column h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.footer-column p,
+.footer-column a {
+    opacity: 0.85;
+    line-height: 1.7;
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #d4af37;
+}
+.menu-btn {
+    position: absolute;
+    right: 20px;
+    top: 22px;
+    font-size: 26px;
+    cursor: pointer;
+    display: none;
+}
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 30px;
+    padding-top: 20px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+@media (max-width:768px){
+    nav{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        right:20px;
+        top:75px;
+        background:#000;
+        border:1px solid #333;
+        padding:12px;
+        width:200px;
+    }
+    nav.show{display:flex;}
+    .menu-btn{display:block;}
+    .hero h1{font-size:30px;}
+}
+</style>
+</head>
+
+<body>
+
+<header> 
+     <div class="logo">AR LIFE Photography</div>
+    <div class="tagline">Luxury • Emotion • Timeless Frames</div>
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <nav id="menu">
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\home.html">Home</a>
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\about us.html">About</a>
+        <a href="#">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#">Pricing</a>
+        <a href="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Our Photography Gallery</h1>
+    <p>
+        A complete showcase of our professional work — capturing emotions,
+        elegance, and unforgettable moments across every photography style.
+    </p>
+</div>
+
+<!-- MATERNITY -->
+<div class="section">
+    <h2>Maternity Photography</h2>
+    <p>Graceful moments celebrating motherhood and new beginnings.</p>
+    <div class="grid">
+          <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 1.jpg" alt="Newborn photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 2.jpg" alt="Baby photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 3.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 5.jpg" alt="Family photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 4.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 6.jpg" alt="Family photography">
+         <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 3.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 5.jpg" alt="Family photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 4.jpg" alt="Child photography">
+       
+    </div>
+</div>
+
+<!-- CHILD -->
+<div class="section">
+    <h2>Newborn & Child</h2>
+    <p>Pure innocence and joyful childhood memories.</p>
+    <div class="grid"><img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 1.jpg" alt="Newborn photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 2.jpg" alt="Baby photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 3.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 5.jpg" alt="Family photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 4.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 6.jpg" alt="Family photography">
+         <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 3.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 5.jpg" alt="Family photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 4.jpg" alt="Child photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Children Images\Child 6.jpg" alt="Family photography">
+
+    </div>
+</div>
+
+<!-- WEDDING -->
+<div class="section">
+    <h2>Wedding Photography</h2>
+    <p>Cinematic storytelling of your once-in-a-lifetime celebration.</p>
+    <div class="grid">
+         <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 1.jpg" alt="Wedding photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 2.jpg" alt="Indian wedding photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 3.jpg" alt="Bride groom shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 4.jpg" alt="Wedding ceremony photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 1.jpg" alt="Wedding photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 2.jpg" alt="Indian wedding photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 3.jpg" alt="Bride groom shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 4.jpg" alt="Wedding ceremony photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 1.jpg" alt="Wedding photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Wedding Images\Wedding 2.jpg" alt="Indian wedding photography">">
+    </div>
+</div>
+
+<!-- COUPLE -->
+<div class="section">
+    <h2>Couple & Pre-Wedding</h2>
+    <p>Romantic and expressive photography capturing true connections.</p>
+    <div class="grid">
+       <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 2.jpg" alt="Couple photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 3.jpg" alt="Pre wedding shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 4.jpg" alt="Engagement photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 5.jpg" alt="Romantic couple shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 2.jpg" alt="Couple photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 3.jpg" alt="Pre wedding shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 4.jpg" alt="Engagement photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 5.jpg" alt="Romantic couple shoot">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 2.jpg" alt="Couple photography">
+        <img src="C:\Users\ADMIN\Desktop\AdhiRajPhotoGraphy_files\Images\Couple Images\Couple 3.jpg" alt="Pre wedding shoot">
+    
+    </div>
+</div>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h3>AR LIFE Photography</h3>
+            <p>
+                Premium photography studio specializing in wedding,
+                maternity, newborn, couple, and portrait photography.
+                Capturing emotions with luxury and timeless elegance.
+            </p>
+        </div>
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <a href="about.html">About Us</a><br>
+            <a href="gallery.html">Gallery</a><br>
+            <a href="contact.html">Contact Us</a><br>
+            <a href="#">Pricing</a>
+        </div>
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📞 Phone: <a href="tel:+919999999999">+91 99999 99999</a></p>
+            <p>💬 WhatsApp: <a href="https://wa.me/919999999999">Chat on WhatsApp</a></p>
+            <p>📧 Email: <a href="mailto:arlifephotography@gmail.com">
+                arlifephotography@gmail.com</a></p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-column">
+            <h3>Follow Us</h3>
+            <p>
+                📸 Instagram:<br>
+                <a href="https://instagram.com/arlifephotography" target="_blank">
+                    @arlifephotography
+                </a>
+            </p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 AR LIFE Photography — Luxury Visual Storytelling
+    </div>
+</footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("menu").classList.toggle("show");
+}
+</script>
+</body>
+</html>
